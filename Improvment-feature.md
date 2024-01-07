@@ -1,0 +1,2 @@
+- Bukan bro frans,payment ini cuma untuk bulanan di perumahan untuk bayar air,keamanan gitu
+- Kek payment lewat bank tapi nti ada kek datanya gitu pas dah masukin blok, nama sama jam nya. Bisa diliat admin aja gitu, gak usah ada pembayaran aslinya
